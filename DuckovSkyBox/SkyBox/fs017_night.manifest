@@ -1,0 +1,25 @@
+ManifestFileVersion: 0
+CRC: 707342030
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 3930a5113d279bace915df3e9b95ca1e
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: b30fce1a9ad74efb72be6c308c56e365
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: 3930a5113d279bace915df3e9b95ca1e
+HashAppended: 0
+ClassTypes:
+- Class: 21
+  Script: {instanceID: 0}
+- Class: 28
+  Script: {instanceID: 0}
+- Class: 48
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- "Assets/SkySeries Freebie/\u9E2D\u79D1\u592B\u5929\u7A7A\u76D2/FS017_Night.mat"
+- Assets/Fantasy Skybox FREE/Panoramics/FS017/FS017_Night.png
+Dependencies: []

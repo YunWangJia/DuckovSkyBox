@@ -1,0 +1,30 @@
+ManifestFileVersion: 0
+CRC: 2762062109
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 2f5c96ac75bf2a44c09722d03934e5b0
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: b30fce1a9ad74efb72be6c308c56e365
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: 2f5c96ac75bf2a44c09722d03934e5b0
+HashAppended: 0
+ClassTypes:
+- Class: 21
+  Script: {instanceID: 0}
+- Class: 28
+  Script: {instanceID: 0}
+- Class: 48
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/SkySeries Freebie/FreebieHdri/MegaSunLeft.hdr
+- Assets/SkySeries Freebie/FreebieHdri/MegaSunBack.hdr
+- Assets/SkySeries Freebie/FreebieHdri/MegaSunBottom.hdr
+- Assets/SkySeries Freebie/FreebieHdri/MegaSunTop.hdr
+- Assets/SkySeries Freebie/FreebieHdri/MegaSunRight.hdr
+- Assets/SkySeries Freebie/FreebieHdri/MegaSunFront.hdr
+- "Assets/SkySeries Freebie/\u9E2D\u79D1\u592B\u5929\u7A7A\u76D2/DuckovSidedMegaSun.mat"
+Dependencies: []

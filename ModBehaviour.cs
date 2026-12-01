@@ -279,6 +279,12 @@ namespace DuckovSkyBox
                 case "Level_HiddenWarehouse_CellarUnderGround"://仓库区，地下
                 case "Level_Farm_01"://农场镇
                 case "Level_SnowMilitaryBase"://新增了冬季主题地图：37号实验区。
+                case "Level_SurivalChallenge"://新增，海岛
+                case "Level_Guide_2"://新增，解包区域
+                case "Level_Desert"://新增，解包区域
+                case "Level_DemoChallenge_1"://新增，解包区域
+                case "Level_ChallengeSnow"://新增，解包区域
+
                     Debug.Log($"场景更换：{scene.name}");
                     Invoke("DelayDetection", 2f);
                     break;
@@ -339,6 +345,12 @@ namespace DuckovSkyBox
                 case "Level_HiddenWarehouse_CellarUnderGround"://仓库区，地下
                 case "Level_Farm_01"://农场镇
                 case "Level_SnowMilitaryBase"://新增了冬季主题地图：37号实验区。
+                case "Level_SurivalChallenge"://新增，海岛
+                case "Level_Guide_2"://新增，解包区域
+                case "Level_Desert"://新增，解包区域
+                case "Level_DemoChallenge_1"://新增，解包区域
+                case "Level_ChallengeSnow"://新增，解包区域
+
                     return true;
             }
             return false;
@@ -359,22 +371,25 @@ namespace DuckovSkyBox
 
             switch (currentSceneName)
             {
-                case "Level_GroundZero_1"://零号区
-                    SetTheFinalSkyBox(fastTime);
-                    break;
+                
                 case "Level_StormZone_1"://风暴区
                     SetTheFinalSkyBox(1);
                     break;
 
+                case "Level_GroundZero_1"://零号区
                 case "Level_HiddenWarehouse"://仓库区
                 case "Level_HiddenWarehouse_CellarUnderGround"://仓库区，地下
+                case "Level_Farm_01"://农场镇
+                case "Level_SnowMilitaryBase"://新增了冬季主题地图：37号实验区。
+                case "Level_SurivalChallenge"://新增，海岛
+                case "Level_Guide_2"://新增，解包区域
+                case "Level_Desert"://新增，解包区域
+                case "Level_DemoChallenge_1"://新增，解包区域
+                case "Level_ChallengeSnow"://新增，解包区域
+
                     SetTheFinalSkyBox(fastTime);
                     break;
 
-                case "Level_Farm_01"://农场镇
-                case "Level_SnowMilitaryBase"://新增了冬季主题地图：37号实验区。
-                    SetTheFinalSkyBox(fastTime);
-                    break;
 
                 default:
                     return;

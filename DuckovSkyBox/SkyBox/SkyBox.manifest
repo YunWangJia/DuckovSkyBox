@@ -1,0 +1,82 @@
+ManifestFileVersion: 0
+CRC: 3454720726
+AssetBundleManifest:
+  AssetBundleInfos:
+    Info_0:
+      Name: allsky_night_moonburst_equirect
+      Dependencies: {}
+    Info_1:
+      Name: allsky_space_anotherplanet
+      Dependencies: {}
+    Info_2:
+      Name: casualday
+      Dependencies: {}
+    Info_3:
+      Name: cloudedsunglow
+      Dependencies: {}
+    Info_4:
+      Name: cloudymorning
+      Dependencies: {}
+    Info_5:
+      Name: coriolisnight4k
+      Dependencies: {}
+    Info_6:
+      Name: cosmiccoolcloud_eq
+      Dependencies: {}
+    Info_7:
+      Name: dayintheclouds
+      Dependencies: {}
+    Info_8:
+      Name: deepduskequirect
+      Dependencies: {}
+    Info_9:
+      Name: duckovsidedfluffball
+      Dependencies: {}
+    Info_10:
+      Name: duckovsidedmegasun
+      Dependencies: {}
+    Info_11:
+      Name: epic_bluesunset_equirect
+      Dependencies: {}
+    Info_12:
+      Name: fluffballday
+      Dependencies: {}
+    Info_13:
+      Name: fs003_sunset
+      Dependencies: {}
+    Info_14:
+      Name: fs017_night
+      Dependencies: {}
+    Info_15:
+      Name: highfantasy
+      Dependencies: {}
+    Info_16:
+      Name: megasun
+      Dependencies: {}
+    Info_17:
+      Name: planetaryearth
+      Dependencies: {}
+    Info_18:
+      Name: purple_2k_resolution
+      Dependencies: {}
+    Info_19:
+      Name: sb2
+      Dependencies: {}
+    Info_20:
+      Name: skyboxv1_earthfar
+      Dependencies: {}
+    Info_21:
+      Name: skyboxv1_jupiter1
+      Dependencies: {}
+    Info_22:
+      Name: skyboxv1_jupiter2
+      Dependencies: {}
+    Info_23:
+      Name: skyhighfluffycloudfield
+      Dependencies: {}
+    Info_24:
+      Name: sunlesscirruscover
+      Dependencies: {}
+    Info_25:
+      Name: unearthlyred
+      Dependencies: {}

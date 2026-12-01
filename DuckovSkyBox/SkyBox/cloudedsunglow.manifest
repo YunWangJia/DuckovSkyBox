@@ -1,0 +1,25 @@
+ManifestFileVersion: 0
+CRC: 485442244
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: d9a553f1cb26896b72878bad53454463
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: cd6acaf1aaec159fb3b4e5ceab71b539
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: d9a553f1cb26896b72878bad53454463
+HashAppended: 0
+ClassTypes:
+- Class: 21
+  Script: {instanceID: 0}
+- Class: 48
+  Script: {instanceID: 0}
+- Class: 89
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- "Assets/SkySeries Freebie/\u9E2D\u79D1\u592B\u5929\u7A7A\u76D2/CloudedSunGlow.mat"
+- Assets/SkySeries Freebie/FreebieHdri/CloudedSunGlow4k.hdr
+Dependencies: []

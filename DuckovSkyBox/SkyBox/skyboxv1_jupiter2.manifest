@@ -1,0 +1,30 @@
+ManifestFileVersion: 0
+CRC: 966945114
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 483c895aba08c50e2fc0206272e5d4fc
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: b30fce1a9ad74efb72be6c308c56e365
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: 483c895aba08c50e2fc0206272e5d4fc
+HashAppended: 0
+ClassTypes:
+- Class: 21
+  Script: {instanceID: 0}
+- Class: 28
+  Script: {instanceID: 0}
+- Class: 48
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- "Assets/SkySeries Freebie/\u9E2D\u79D1\u592B\u5929\u7A7A\u76D2/skyboxv1_jupiter2.mat"
+- Assets/Stagit/SkyboxEarthPlanets/textures/skyboxv1_jupiter2/jupiter3004.png
+- Assets/Stagit/SkyboxEarthPlanets/textures/skyboxv1_jupiter2/jupiter3005.png
+- Assets/Stagit/SkyboxEarthPlanets/textures/skyboxv1_jupiter2/jupiter3001.png
+- Assets/Stagit/SkyboxEarthPlanets/textures/skyboxv1_jupiter2/jupiter3002.png
+- Assets/Stagit/SkyboxEarthPlanets/textures/skyboxv1_jupiter2/jupiter3006.png
+- Assets/Stagit/SkyboxEarthPlanets/textures/skyboxv1_jupiter2/jupiter3003.png
+Dependencies: []

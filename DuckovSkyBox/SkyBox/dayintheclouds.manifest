@@ -1,0 +1,25 @@
+ManifestFileVersion: 0
+CRC: 112506283
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 3138589d77b274bbec07293cee31e136
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: cd6acaf1aaec159fb3b4e5ceab71b539
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: 3138589d77b274bbec07293cee31e136
+HashAppended: 0
+ClassTypes:
+- Class: 21
+  Script: {instanceID: 0}
+- Class: 48
+  Script: {instanceID: 0}
+- Class: 89
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- "Assets/SkySeries Freebie/\u9E2D\u79D1\u592B\u5929\u7A7A\u76D2/DayInTheClouds.mat"
+- Assets/SkySeries Freebie/FreebieHdri/DayInTheClouds4k.hdr
+Dependencies: []

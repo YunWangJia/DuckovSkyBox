@@ -110,6 +110,9 @@
     <Reference Update="G:\SteamLibrary\steamapps\common\Escape from Duckov\Duckov_Data\Managed\Unity.Splines.dll">
       <Private>False</Private>
     </Reference>
+    <Reference Update="G:\SteamLibrary\steamapps\common\Escape from Duckov\Duckov_Data\Managed\Unity.TerrainTools.dll">
+      <Private>False</Private>
+    </Reference>
     <Reference Update="G:\SteamLibrary\steamapps\common\Escape from Duckov\Duckov_Data\Managed\Unity.TextMeshPro.dll">
       <Private>False</Private>
     </Reference>
